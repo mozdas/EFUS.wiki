@@ -1,0 +1,1 @@
+This repository contains the Evoked LFP Analysis and Spike Sorting pipelines for the electrophysiology experiments in the Yanik Lab. 
